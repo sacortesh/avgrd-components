@@ -1,6 +1,6 @@
 {
   "name": "avgrd-components",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A WinForms-inspired design system built with Lit Element",
   "type": "module",
   "main": "dist/index.js",
@@ -28,7 +28,8 @@
     "format": "prettier --write \"src/**/*.ts\"",
     "test": "web-test-runner --coverage",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "deploy": "./scripts/deploy.sh"
   },
   "keywords": [
     "lit",
@@ -37,7 +38,7 @@
     "winforms",
     "components"
   ],
-  "author": "",
+  "author": "Sergio Cortes <sacortesh@github.com>",
   "license": "MIT",
   "repository": {
     "type": "git",

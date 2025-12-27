@@ -29,3 +29,7 @@ storybook-static/
 .env
 .env.local
 .env.*.local
+
+# AI
+.claude/
+.cursor/

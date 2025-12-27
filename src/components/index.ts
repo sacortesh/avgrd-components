@@ -31,7 +31,15 @@ export { AvgrdMenuDivider } from './menu/avgrd-menu-divider';
 // Canvas
 export { AvgrdCanvas } from './canvas/avgrd-canvas';
 export * from './canvas/types';
-// export { AvgrdTabControl } from './tabs/avgrd-tab-control';
+
+// StatusBar
+export { AvgrdStatusbar } from './statusbar/avgrd-statusbar';
+export { AvgrdStatusbarItem } from './statusbar/avgrd-statusbar-item';
+
+// Tabs
+export { AvgrdTabcontrol } from './tabs/avgrd-tabcontrol';
+export { AvgrdTab } from './tabs/avgrd-tab';
+export { AvgrdTabpanel } from './tabs/avgrd-tabpanel';
 
 // List controls
 // export { AvgrdListbox } from './listbox/avgrd-listbox';
